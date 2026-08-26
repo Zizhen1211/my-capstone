@@ -1,0 +1,27 @@
+Zizhen‘s HTML Notes
+
+Part 1
+- <head> contains page information
+- <title> names the browser tab.
+- <body> contains the visible content
+- <!-- comment --> adds a note in the code
+Part 2
+- <h1> is the biggest heading
+- <h6> is the smallest heading
+- <p> makes a paragraph
+- <strong> makes important text bold
+- <em> makes text italic
+- Headings and paragraphs are block elements.
+- Strong and em are inline elements
+Part 3
+- <ol> makes a numbered list.
+- <ul> makes a bullet list
+- <li> makes a list item
+- A nested list is a list inside another list item
+My Practice
+- I changed the webpage title
+- I added an HTML comment
+- I practiced different headings
+- I used strong and em tags
+- I made ordered and unordered lists
+- I made a nested list
